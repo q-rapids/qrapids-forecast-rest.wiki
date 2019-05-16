@@ -1,8 +1,4 @@
-# Q-Rapids Forecasting ![](https://img.shields.io/badge/License-Apache2.0-blue.svg)
-
-Q-Rapids Forecast RESTful services provide forecasting using historical data stored in an Elasticsearch Cluster. 
-
-# How to Deploy
+# How to Deploy Q-Rapids Forecasting service
 ## Requisites
 The requisites to deploy Q-Rapids Dashboard are:
 * A web server, e.g. Tomcat
@@ -47,15 +43,3 @@ By default, Rserve will start the server listening on the 6311 port. You can cha
 
 Check if you have the indexes for each product you have configured for the **qrapids-eval**. The elastic indexes accessed by this component are indexes containing metrics and factors (see detailed information at [Elasticsearch Indexes](https://github.com/q-rapids/qrapids-dashboard/wiki/Elasticsearch-Indexes))
 
-## Licensing
-
-Software licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)
- 
-Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
-
-## Contact
-
-For problems regarding this component, please open an issue in the [issues section](https://github.com/q-rapidsqrapids-forecast-rest/issues). You can find some guidelines for submitting issues in the [Q-Rapids repository](https://github.com/q-rapids/q-rapids/blob/master/CONTRIBUTING.md).
-
-For general information, please use the [Q-Rapids project website](http://www.q-rapids.eu/contact).
